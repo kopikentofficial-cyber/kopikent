@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Menu Pre Order</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <img src="img/logo.png" class="logo">
+</header>
+
+<nav>
+  <button onclick="filterMenu('kopi')">Kopi</button>
+  <button onclick="filterMenu('noncoffee')">Non Coffee</button>
+  <button onclick="filterMenu('panas')">Panas</button>
+  <button onclick="filterMenu('dingin')">Dingin</button>
+  <button onclick="filterMenu('makanan')">Makanan</button>
+</nav>
+
+<section id="menu">
+  <div class="item kopi panas">
+    <h3>Americano</h3>
+    <p>Rp15.000</p>
+    <button onclick="addCart('Americano',15000)">Tambah</button>
+  </div>
+
+  <div class="item noncoffee dingin">
+    <h3>Chocolate Ice</h3>
+    <p>Rp18.000</p>
+    <button onclick="addCart('Chocolate Ice',18000)">Tambah</button>
+  </div>
+
+  <div class="item makanan">
+    <h3>Roti Bakar</h3>
+    <p>Rp12.000</p>
+    <button onclick="addCart('Roti Bakar',12000)">Tambah</button>
+  </div>
+</section>
+
+<footer>
+  <button class="checkout" onclick="checkoutWA()">Pesan via WhatsApp</button>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
